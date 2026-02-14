@@ -1,0 +1,4 @@
+{
+  "nav": {"home": "Ana Sayfa", "personal": "Kişisel", "business": "İşletme", "pricing": "Fiyatlandırma", "about": "Hakkında", "login": "Giriş Yap", "signup": "Kaydol", "admin": "Admin", "dashboard": "Panel"},
+  "hero": {"title": "Geleceğin Dijital Bankacılığı", "subtitle": "Paranızı akıllıca yönetin", "cta": "Hesap Aç", "secondary": "Daha Fazla"}
+}

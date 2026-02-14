@@ -1,0 +1,185 @@
+{
+  "nav": {
+    "home": "Home",
+    "personal": "Personal",
+    "business": "Business",
+    "pricing": "Pricing",
+    "about": "About",
+    "login": "Login",
+    "signup": "Sign Up",
+    "admin": "Admin",
+    "dashboard": "Dashboard"
+  },
+  "hero": {
+    "title": "Digital Banking for the Future",
+    "subtitle": "Manage your money with intelligence, security, and convenience. No abusive fees, no bureaucracy.",
+    "cta": "Open My Account",
+    "secondary": "Learn More"
+  },
+  "features": {
+    "title": "Everything you need in one place",
+    "subtitle": "Modern banking services for your financial life",
+    "card1": {
+      "title": "Free Digital Account",
+      "description": "Open your account in minutes from home. Zero maintenance fees."
+    },
+    "card2": {
+      "title": "Card without Annual Fee",
+      "description": "Credit and debit card without annual fees. Accepted worldwide."
+    },
+    "card3": {
+      "title": "Unlimited Transfers",
+      "description": "Wire transfers and unlimited transactions at no additional cost."
+    },
+    "card4": {
+      "title": "Smart Investments",
+      "description": "Invest your money safely with guaranteed returns."
+    }
+  },
+  "creditCard": {
+    "title": "Credit Card without Annual Fee",
+    "subtitle": "Total control of your spending in the palm of your hand",
+    "feature1": "Cashback on all purchases",
+    "feature2": "Limit adjusted to your profile",
+    "feature3": "Contactless payment",
+    "feature4": "Instant lock and unlock"
+  },
+  "mobileApp": {
+    "title": "Complete banking on your phone",
+    "subtitle": "Download the app and have everything in your hand",
+    "feature1": "Simple and intuitive interface",
+    "feature2": "Real-time notifications",
+    "feature3": "Biometrics for security",
+    "feature4": "Available for iOS and Android"
+  },
+  "testimonials": {
+    "title": "What our customers say",
+    "subtitle": "Over 5 million people trust Amazônia Banco",
+    "testimonial1": {
+      "text": "Best digital bank I've ever used. Everything is fast and uncomplicated.",
+      "author": "Mary Smith",
+      "role": "Entrepreneur"
+    },
+    "testimonial2": {
+      "text": "The service is exceptional. They solve everything in minutes via chat.",
+      "author": "John Doe",
+      "role": "Developer"
+    },
+    "testimonial3": {
+      "text": "I saved a lot on fees. I recommend it to everyone!",
+      "author": "Anna Johnson",
+      "role": "Designer"
+    }
+  },
+  "cta": {
+    "title": "Ready to get started?",
+    "subtitle": "Open your free account in less than 5 minutes",
+    "button": "Create Account Now"
+  },
+  "footer": {
+    "description": "Complete and free digital bank. Made for you.",
+    "company": "Company",
+    "about": "About Us",
+    "careers": "Careers",
+    "press": "Press",
+    "legal": "Legal",
+    "privacy": "Privacy",
+    "terms": "Terms of Use",
+    "contact": "Contact",
+    "support": "Support",
+    "help": "Help Center",
+    "rights": "All rights reserved."
+  },
+  "about": {
+    "title": "About Amazônia Banco",
+    "subtitle": "Revolutionizing the banking system with technology and transparency",
+    "mission": {
+      "title": "Our Mission",
+      "description": "Democratize access to quality financial services, eliminating bureaucracy and abusive fees."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "description": "To be the most reliable and innovative digital bank in Latin America by 2030."
+    },
+    "values": {
+      "title": "Our Values",
+      "value1": "Total Transparency",
+      "value2": "Constant Innovation",
+      "value3": "Maximum Security",
+      "value4": "Humanized Service"
+    }
+  },
+  "personal": {
+    "title": "Personal Banking",
+    "subtitle": "Complete digital account for you",
+    "accounts": "Accounts",
+    "cards": "Cards",
+    "investments": "Investments",
+    "loans": "Loans"
+  },
+  "business": {
+    "title": "Business Banking",
+    "subtitle": "Financial solutions to grow your business",
+    "checking": "Business Account",
+    "payments": "Payments",
+    "invoicing": "Invoicing",
+    "team": "Team Management"
+  },
+  "pricing": {
+    "title": "Choose Your Plan",
+    "subtitle": "Transparent plans for all needs",
+    "monthly": "/ month",
+    "selectPlan": "Select Plan",
+    "basic": {
+      "name": "Basic Account",
+      "price": "$9"
+    },
+    "premium": {
+      "name": "Premium Account",
+      "price": "$29"
+    },
+    "business": {
+      "name": "Business Pro",
+      "price": "$79"
+    }
+  },
+  "auth": {
+    "login": "Login",
+    "signup": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full Name",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "createAccount": "Create account",
+    "signIn": "Sign in",
+    "error": "Invalid credentials",
+    "success": "Login successful!"
+  },
+  "dashboard": {
+    "title": "User Dashboard",
+    "welcome": "Welcome back",
+    "profile": "Profile",
+    "subscription": "Subscription",
+    "payments": "Payments",
+    "settings": "Settings",
+    "logout": "Logout",
+    "currentPlan": "Current Plan",
+    "status": "Status",
+    "since": "Since",
+    "upgrade": "Upgrade"
+  },
+  "admin": {
+    "title": "Admin Dashboard",
+    "users": "Users",
+    "subscriptions": "Subscriptions",
+    "revenue": "Revenue",
+    "analytics": "Analytics",
+    "totalUsers": "Total Users",
+    "activeSubscriptions": "Active Subscriptions",
+    "monthlyRevenue": "Monthly Revenue",
+    "recentUsers": "Recent Users"
+  }
+}

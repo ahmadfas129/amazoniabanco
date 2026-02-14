@@ -1,0 +1,4 @@
+{
+  "nav": {"home": "Strona główna", "personal": "Osobiste", "business": "Biznes", "pricing": "Cennik", "about": "O nas", "login": "Zaloguj", "signup": "Zarejestruj", "admin": "Admin", "dashboard": "Panel"},
+  "hero": {"title": "Bankowość Cyfrowa Przyszłości", "subtitle": "Zarządzaj swoimi pieniędzmi inteligentnie", "cta": "Otwórz Konto", "secondary": "Dowiedz się więcej"}
+}

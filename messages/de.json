@@ -1,0 +1,19 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "personal": "Privat",
+    "business": "Geschäft",
+    "pricing": "Preise",
+    "about": "Über uns",
+    "login": "Anmelden",
+    "signup": "Registrieren",
+    "admin": "Admin",
+    "dashboard": "Dashboard"
+  },
+  "hero": {
+    "title": "Digitales Banking für die Zukunft",
+    "subtitle": "Verwalten Sie Ihr Geld mit Intelligenz, Sicherheit und Bequemlichkeit.",
+    "cta": "Konto Eröffnen",
+    "secondary": "Mehr Erfahren"
+  }
+}

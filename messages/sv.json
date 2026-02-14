@@ -1,0 +1,4 @@
+{
+  "nav": {"home": "Hem", "personal": "Personlig", "business": "Företag", "pricing": "Priser", "about": "Om", "login": "Logga in", "signup": "Registrera", "admin": "Admin", "dashboard": "Dashboard"},
+  "hero": {"title": "Digital Banking för Framtiden", "subtitle": "Hantera dina pengar intelligent", "cta": "Öppna Konto", "secondary": "Läs Mer"}
+}

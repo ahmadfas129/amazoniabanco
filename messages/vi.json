@@ -1,0 +1,4 @@
+{
+  "nav": {"home": "Trang chủ", "personal": "Cá nhân", "business": "Doanh nghiệp", "pricing": "Giá", "about": "Giới thiệu", "login": "Đăng nhập", "signup": "Đăng ký", "admin": "Quản trị", "dashboard": "Bảng điều khiển"},
+  "hero": {"title": "Ngân hàng Số cho Tương lai", "subtitle": "Quản lý tiền của bạn một cách thông minh", "cta": "Mở Tài khoản", "secondary": "Tìm hiểu thêm"}
+}

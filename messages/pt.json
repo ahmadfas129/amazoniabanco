@@ -1,0 +1,185 @@
+{
+  "nav": {
+    "home": "Início",
+    "personal": "Pessoa Física",
+    "business": "Empresas",
+    "pricing": "Planos",
+    "about": "Sobre",
+    "login": "Entrar",
+    "signup": "Criar Conta",
+    "admin": "Admin",
+    "dashboard": "Painel"
+  },
+  "hero": {
+    "title": "Banco Digital para o Futuro",
+    "subtitle": "Gerencie seu dinheiro com inteligência, segurança e praticidade. Sem taxas abusivas, sem burocracia.",
+    "cta": "Abrir Minha Conta",
+    "secondary": "Saiba Mais"
+  },
+  "features": {
+    "title": "Tudo que você precisa em um só lugar",
+    "subtitle": "Serviços bancários modernos para sua vida financeira",
+    "card1": {
+      "title": "Conta Digital Gratuita",
+      "description": "Abra sua conta em minutos sem sair de casa. Zero taxas de manutenção."
+    },
+    "card2": {
+      "title": "Cartão sem Anuidade",
+      "description": "Cartão de crédito e débito sem anuidade. Aceito em todo o mundo."
+    },
+    "card3": {
+      "title": "Transferências Ilimitadas",
+      "description": "TED, PIX e transferências ilimitadas sem custo adicional."
+    },
+    "card4": {
+      "title": "Investimentos Inteligentes",
+      "description": "Invista seu dinheiro com segurança e rentabilidade garantida."
+    }
+  },
+  "creditCard": {
+    "title": "Cartão de Crédito sem Anuidade",
+    "subtitle": "Controle total dos seus gastos na palma da mão",
+    "feature1": "Cashback em todas as compras",
+    "feature2": "Limite ajustado ao seu perfil",
+    "feature3": "Pagamento por aproximação",
+    "feature4": "Bloqueio e desbloqueio instantâneo"
+  },
+  "mobileApp": {
+    "title": "Banco completo no seu celular",
+    "subtitle": "Baixe o app e tenha tudo na palma da mão",
+    "feature1": "Interface simples e intuitiva",
+    "feature2": "Notificações em tempo real",
+    "feature3": "Biometria para segurança",
+    "feature4": "Disponível para iOS e Android"
+  },
+  "testimonials": {
+    "title": "O que nossos clientes dizem",
+    "subtitle": "Mais de 5 milhões de pessoas confiam no Amazônia Banco",
+    "testimonial1": {
+      "text": "Melhor banco digital que já usei. Tudo é rápido e sem complicação.",
+      "author": "Maria Silva",
+      "role": "Empresária"
+    },
+    "testimonial2": {
+      "text": "O atendimento é excepcional. Resolvem tudo em minutos pelo chat.",
+      "author": "João Santos",
+      "role": "Desenvolvedor"
+    },
+    "testimonial3": {
+      "text": "Economizei muito em taxas. Recomendo para todos!",
+      "author": "Ana Costa",
+      "role": "Designer"
+    }
+  },
+  "cta": {
+    "title": "Pronto para começar?",
+    "subtitle": "Abra sua conta grátis em menos de 5 minutos",
+    "button": "Criar Conta Agora"
+  },
+  "footer": {
+    "description": "Banco digital completo e gratuito. Feito para você.",
+    "company": "Empresa",
+    "about": "Sobre Nós",
+    "careers": "Carreiras",
+    "press": "Imprensa",
+    "legal": "Legal",
+    "privacy": "Privacidade",
+    "terms": "Termos de Uso",
+    "contact": "Contato",
+    "support": "Suporte",
+    "help": "Central de Ajuda",
+    "rights": "Todos os direitos reservados."
+  },
+  "about": {
+    "title": "Sobre o Amazônia Banco",
+    "subtitle": "Revolucionando o sistema bancário com tecnologia e transparência",
+    "mission": {
+      "title": "Nossa Missão",
+      "description": "Democratizar o acesso a serviços financeiros de qualidade, eliminando burocracias e taxas abusivas."
+    },
+    "vision": {
+      "title": "Nossa Visão",
+      "description": "Ser o banco digital mais confiável e inovador da América Latina até 2030."
+    },
+    "values": {
+      "title": "Nossos Valores",
+      "value1": "Transparência Total",
+      "value2": "Inovação Constante",
+      "value3": "Segurança Máxima",
+      "value4": "Atendimento Humanizado"
+    }
+  },
+  "personal": {
+    "title": "Pessoa Física",
+    "subtitle": "Conta digital completa para você",
+    "accounts": "Contas",
+    "cards": "Cartões",
+    "investments": "Investimentos",
+    "loans": "Empréstimos"
+  },
+  "business": {
+    "title": "Empresas",
+    "subtitle": "Soluções financeiras para seu negócio crescer",
+    "checking": "Conta Empresarial",
+    "payments": "Pagamentos",
+    "invoicing": "Faturamento",
+    "team": "Gestão de Equipe"
+  },
+  "pricing": {
+    "title": "Escolha seu Plano",
+    "subtitle": "Planos transparentes para todas as necessidades",
+    "monthly": "/ mês",
+    "selectPlan": "Escolher Plano",
+    "basic": {
+      "name": "Conta Básica",
+      "price": "$9"
+    },
+    "premium": {
+      "name": "Conta Premium",
+      "price": "$29"
+    },
+    "business": {
+      "name": "Business Pro",
+      "price": "$79"
+    }
+  },
+  "auth": {
+    "login": "Entrar",
+    "signup": "Criar Conta",
+    "email": "E-mail",
+    "password": "Senha",
+    "name": "Nome Completo",
+    "confirmPassword": "Confirmar Senha",
+    "forgotPassword": "Esqueceu a senha?",
+    "noAccount": "Não tem uma conta?",
+    "hasAccount": "Já tem uma conta?",
+    "createAccount": "Criar conta",
+    "signIn": "Fazer login",
+    "error": "Credenciais inválidas",
+    "success": "Login realizado com sucesso!"
+  },
+  "dashboard": {
+    "title": "Painel do Usuário",
+    "welcome": "Bem-vindo de volta",
+    "profile": "Perfil",
+    "subscription": "Assinatura",
+    "payments": "Pagamentos",
+    "settings": "Configurações",
+    "logout": "Sair",
+    "currentPlan": "Plano Atual",
+    "status": "Status",
+    "since": "Desde",
+    "upgrade": "Fazer Upgrade"
+  },
+  "admin": {
+    "title": "Painel Administrativo",
+    "users": "Usuários",
+    "subscriptions": "Assinaturas",
+    "revenue": "Receita",
+    "analytics": "Análises",
+    "totalUsers": "Total de Usuários",
+    "activeSubscriptions": "Assinaturas Ativas",
+    "monthlyRevenue": "Receita Mensal",
+    "recentUsers": "Usuários Recentes"
+  }
+}

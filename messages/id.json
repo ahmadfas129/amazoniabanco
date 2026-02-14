@@ -1,0 +1,4 @@
+{
+  "nav": {"home": "Beranda", "personal": "Pribadi", "business": "Bisnis", "pricing": "Harga", "about": "Tentang", "login": "Masuk", "signup": "Daftar", "admin": "Admin", "dashboard": "Dasbor"},
+  "hero": {"title": "Perbankan Digital untuk Masa Depan", "subtitle": "Kelola uang Anda dengan cerdas", "cta": "Buka Akun", "secondary": "Pelajari Lebih Lanjut"}
+}

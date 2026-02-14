@@ -1,0 +1,26 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "personal": "Personnel",
+    "business": "Entreprise",
+    "pricing": "Tarifs",
+    "about": "À propos",
+    "login": "Connexion",
+    "signup": "S'inscrire",
+    "admin": "Admin",
+    "dashboard": "Tableau de bord"
+  },
+  "hero": {
+    "title": "Banque Numérique pour l'Avenir",
+    "subtitle": "Gérez votre argent avec intelligence, sécurité et commodité.",
+    "cta": "Ouvrir Mon Compte",
+    "secondary": "En Savoir Plus"
+  },
+  "auth": {
+    "login": "Connexion",
+    "signup": "S'inscrire",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "name": "Nom Complet"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "nav": {"home": "ホーム", "personal": "個人", "business": "ビジネス", "pricing": "料金", "about": "について", "login": "ログイン", "signup": "サインアップ", "admin": "管理", "dashboard": "ダッシュボード"},
+  "hero": {"title": "未来のデジタルバンキング", "subtitle": "インテリジェントにお金を管理", "cta": "口座開設", "secondary": "詳細"}
+}

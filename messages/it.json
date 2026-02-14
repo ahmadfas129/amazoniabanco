@@ -1,0 +1,4 @@
+{
+  "nav": {"home": "Home", "personal": "Personal", "business": "Business", "pricing": "Pricing", "about": "About", "login": "Login", "signup": "Sign Up", "admin": "Admin", "dashboard": "Dashboard"},
+  "hero": {"title": "Digital Banking for the Future", "subtitle": "Manage your money with intelligence", "cta": "Open Account", "secondary": "Learn More"}
+}

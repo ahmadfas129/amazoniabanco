@@ -1,0 +1,4 @@
+{
+  "nav": {"home": "홈", "personal": "개인", "business": "비즈니스", "pricing": "가격", "about": "소개", "login": "로그인", "signup": "가입", "admin": "관리자", "dashboard": "대시보드"},
+  "hero": {"title": "미래를 위한 디지털 뱅킹", "subtitle": "지능적으로 돈을 관리하세요", "cta": "계좌 개설", "secondary": "더 알아보기"}
+}

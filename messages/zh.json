@@ -1,0 +1,4 @@
+{
+  "nav": {"home": "首页", "personal": "个人", "business": "商业", "pricing": "价格", "about": "关于", "login": "登录", "signup": "注册", "admin": "管理", "dashboard": "仪表板"},
+  "hero": {"title": "未来的数字银行", "subtitle": "智能管理您的资金", "cta": "开户", "secondary": "了解更多"}
+}
